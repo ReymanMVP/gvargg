@@ -55,7 +55,7 @@ export function Hero() {
               className="bg-primary text-primary-foreground hover:bg-primary/90 gap-2 w-full sm:w-auto px-8 py-6 text-lg glow"
               asChild
             >
-              <a href="tel:+34600000000">
+              <a href="tel:+34657048505">
                 <Phone className="w-5 h-5" />
                 Solicitar grúa
               </a>
@@ -66,7 +66,7 @@ export function Hero() {
               className="border-primary/50 text-foreground hover:bg-primary/10 gap-2 w-full sm:w-auto px-8 py-6 text-lg"
               asChild
             >
-              <a href="https://wa.me/34600000000" target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/34657048505" target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="w-5 h-5" />
                 Hablar por WhatsApp
               </a>

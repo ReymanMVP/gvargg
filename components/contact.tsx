@@ -10,8 +10,8 @@ const contactInfo = [
   {
     icon: Phone,
     label: "Teléfono",
-    value: "+34 600 000 000",
-    href: "tel:+34600000000",
+    value: "+34 657 04 85 05",
+    href: "tel:+34657048505",
   },
   {
     icon: Mail,
@@ -88,7 +88,7 @@ export function Contact() {
                 className="bg-primary text-primary-foreground hover:bg-primary/90 gap-2 py-6"
                 asChild
               >
-                <a href="tel:+34600000000">
+                <a href="tel:+34657048505">
                   <Phone className="w-5 h-5" />
                   Llamar ahora
                 </a>
@@ -99,7 +99,7 @@ export function Contact() {
                 className="border-primary/50 text-foreground hover:bg-primary/10 gap-2 py-6"
                 asChild
               >
-                <a href="https://wa.me/34600000000" target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/34657048505" target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="w-5 h-5" />
                   WhatsApp
                 </a>

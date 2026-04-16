@@ -25,7 +25,7 @@ export function Location() {
             {/* Map Area */}
             <div className="lg:col-span-2 relative h-[300px] lg:h-[450px]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3178.0661619871897!2d-5.290489223641095!3d37.22439524373721!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd0d6e5e9c5e4a6b%3A0x6b8b8b8b8b8b8b8b!2sCtra.%20Sevilla%20M%C3%A1laga%2C%2041540%20La%20Puebla%20de%20Cazalla%2C%20Sevilla!5e0!3m2!1ses!2ses!4v1699900000000!5m2!1ses!2ses"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1500!2d-5.321153055163137!3d37.22751839070601!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDEzJzM5LjEiTiA1wrAxOScxNi4yIlc!5e0!3m2!1ses!2ses!4v1699900000000!5m2!1ses!2ses"
                 className="absolute inset-0 w-full h-full border-0 grayscale opacity-80"
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
@@ -69,7 +69,7 @@ export function Location() {
                 asChild
               >
                 <a
-                  href="https://www.google.com/maps/place/Ctra.+Sevilla+M%C3%A1laga,+41540+La+Puebla+de+Cazalla,+Sevilla"
+                  href="https://www.google.com/maps?q=37.22751839070601,-5.321153055163137"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
