@@ -100,11 +100,11 @@ export function Footer() {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="tel:+34600000000"
+                  href="tel:+34657048505"
                   className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors"
                 >
                   <Phone className="w-5 h-5 text-primary" />
-                  +34 600 000 000
+                  +34 657 04 85 05
                 </a>
               </li>
               <li>
